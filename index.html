@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CoMove · Samen bewegen over de middag</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2215%22%20fill%3D%22%231F4E3D%22/%3E%3Cpath%20d%3D%22M39.6%2020.4%20A15.5%2015.5%200%201%200%2039.6%2043.6%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%228.5%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2247%22%20cy%3D%2232%22%20r%3D%227.2%22%20fill%3D%22%23E58D4F%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -235,6 +236,15 @@ input[type=range]{width:100%;margin-top:14px;accent-color:var(--o);height:44px}
 .plan.hot li svg{color:var(--o2)}
 .plan .badge{align-self:flex-start;background:var(--o);color:#fff;font-size:13px;font-weight:800;padding:6px 12px;border-radius:999px;margin-bottom:14px}
 .note{margin-top:28px;text-align:center;color:var(--mute);font-size:15px}
+.tiers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:40px}
+.tier{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 10px;text-align:center}
+.tier small{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.tier b{display:block;font-size:24px;color:var(--g2);margin:4px 0 2px}
+.tier span{font-size:13px;color:var(--mute)}
+.tier.hot{border:2px solid var(--o)}
+.tier.big{background:var(--mint)}
+.tiersnote{margin-top:16px;text-align:center;font-weight:700;color:var(--g2);font-size:15px}
+@media(max-width:700px){.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){.plans{grid-template-columns:1fr}.plan.hot{transform:none}}
 
 /* journey */
@@ -294,7 +304,7 @@ sup a{text-decoration:none;color:inherit}
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<symbol id="logo" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#1F4E3D"/><circle cx="29" cy="20" r="6.2" fill="none" stroke="#fff" stroke-width="4.6"/><path d="M28.5 28.5 26 42.5M15.5 33.5l9.5-3.6 13.5 2.2M26 42.5l-6.5 10.5M26 42.5l7 5.5v7" fill="none" stroke="#fff" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="45.5" cy="15.5" r="4.6" fill="#DB6420"/></symbol>
+<symbol id="logo" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#1F4E3D"/><path d="M39.6 20.4 A15.5 15.5 0 1 0 39.6 43.6" fill="none" stroke="#fff" stroke-width="8.5" stroke-linecap="round"/><circle cx="47" cy="32" r="7.2" fill="#E58D4F"/></symbol>
 <symbol id="i-walk" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4.5" r="2"/><path d="m9 21 2.5-6 2.5 2v4M7 11l3-3 4 1 2 3h3M11.5 15 13 9"/></g></symbol>
 <symbol id="i-run" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4.5" r="2"/><path d="m4 20 4-1 2-3M14 21l-1-5-3-2 2-5 3 3h3M8 9l4-1"/></g></symbol>
 <symbol id="i-padel" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="9" r="6"/><path d="m14.5 13.5 5.5 6"/><circle cx="19" cy="5" r="1.6" fill="currentColor" stroke="none"/></g></symbol>
@@ -315,7 +325,7 @@ sup a{text-decoration:none;color:inherit}
 <nav id="nav"><div class="wrap">
 <a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>CoMove</a>
 <div class="links"><a href="#hoe">Hoe het werkt</a><a href="#waarom">Waarom</a><a href="#bewijs">Bewijs</a><a href="#hr">Voor HR</a><a href="#prijs">Prijs</a><a href="#visie">Visie</a></div>
-<a class="btn org" href="#start">Start gratis pilot</a>
+<a class="btn org" href="mailto:cyriel.mrtn@gmail.com?subject=Gratis%20pilot%20CoMove&amp;body=Hallo%20Cyriel%2C%0A%0AWij%20willen%20graag%20een%20gratis%20pilot%20van%202%20weken%20met%20CoMove%20starten.%0A%0ABedrijf%3A%0AAantal%20medewerkers%3A%0ALocatie%3A%0AContactpersoon%20en%20telefoonnummer%3A%0A%0AMet%20vriendelijke%20groeten%2C%0A">Start gratis pilot</a>
 </div></nav>
 
 <main id="top">
@@ -325,11 +335,11 @@ sup a{text-decoration:none;color:inherit}
   <div class="kicker rv">Voor werkgevers die welzijn serieus nemen</div>
   <h1 class="rv d1">Move together.<br>Measure <em>impact.</em></h1>
   <p class="lead rv d2">CoMove maakt van samen wandelen, lopen of padellen over de middag een vaste gewoonte. Iemand plant een activiteit, collega's krijgen meteen een melding en sluiten aan met één tik.</p>
-  <div class="cta rv d3"><a class="btn org" href="#start">Start een gratis pilot van 2 weken</a><a class="btn ghost" href="#hoe">Bekijk hoe het werkt</a></div>
+  <div class="cta rv d3"><a class="btn org" href="mailto:cyriel.mrtn@gmail.com?subject=Gratis%20pilot%20CoMove&amp;body=Hallo%20Cyriel%2C%0A%0AWij%20willen%20graag%20een%20gratis%20pilot%20van%202%20weken%20met%20CoMove%20starten.%0A%0ABedrijf%3A%0AAantal%20medewerkers%3A%0ALocatie%3A%0AContactpersoon%20en%20telefoonnummer%3A%0A%0AMet%20vriendelijke%20groeten%2C%0A">Start een gratis pilot van 2 weken</a><a class="btn ghost" href="#hoe">Bekijk hoe het werkt</a></div>
   <div class="trust rv d3">
     <span><svg aria-hidden="true"><use href="#i-check"/></svg>Gratis voor je medewerkers</span>
     <span><svg aria-hidden="true"><use href="#i-check"/></svg>Enkel collega's, nooit vreemden</span>
-    <span><svg aria-hidden="true"><use href="#i-check"/></svg>Live in één dag</span>
+    <span><svg aria-hidden="true"><use href="#i-check"/></svg>Kick-off op locatie</span>
   </div>
 </div>
 
@@ -456,20 +466,20 @@ sup a{text-decoration:none;color:inherit}
   </div>
 
   <div class="km">
-    <div class="kmrow rv"><h3>Gezelschap</h3>
-      <div><div class="w">Vandaag</div><p>Alleen gaan wandelen is minder leuk, dus blijf je in de refter zitten.</p></div>
-      <div><div class="w">Met CoMove</div><p>Je ziet meteen welke collega's meegaan. Enkel mensen van je eigen bedrijf, nooit onbekenden.</p></div>
-      <div class="kres"><div class="w">Resultaat</div><p>Een sterkere band tussen collega's, ook over teams heen.</p></div></div>
-    <div class="kmrow rv"><h3>Initiatief</h3>
-      <div><div class="w">Vandaag</div><p>Niemand wil de eerste zijn die opstaat en voorstelt om te gaan bewegen.</p></div>
-      <div><div class="w">Met CoMove</div><p>Plannen in tien seconden, collega's krijgen meteen een melding en sluiten aan met één tik.</p></div>
-      <div class="kres"><div class="w">Resultaat</div><p>Meer beweging en minder zitten, elke werkdag.</p></div></div>
-    <div class="kmrow rv"><h3>Gewoonte</h3>
-      <div><div class="w">Vandaag</div><p>Welzijnsacties zijn eenmalig: één sportdag, één challenge, en daarna is alles weer zoals vroeger.</p></div>
-      <div><div class="w">Met CoMove</div><p>Vaste momenten in de week, met een herinnering vlak voor vertrek.</p></div>
-      <div class="kres"><div class="w">Resultaat</div><p>Een blijvend effect op welzijn, niet één keer per jaar.</p></div></div>
+    <div class="kmrow rv"><h3>Samen bewegen</h3>
+      <div><div class="w">Vandaag</div><p>Alleen wandelen of een individuele stappenteller. Niemand om mee te gaan, dus blijf je in de refter zitten.</p></div>
+      <div><div class="w">Met CoMove</div><p>Een buddy-app binnen je eigen bedrijf: een collega plant, jij sluit met één tik aan.</p></div>
+      <div class="kres"><div class="w">Resultaat</div><p>Medewerkers bewegen meer, makkelijker en met plezier.</p></div></div>
+    <div class="kmrow rv"><h3>Collega's verbinden</h3>
+      <div><div class="w">Vandaag</div><p>Weinig contact buiten het eigen team. Een pauze of een teambuilding verandert daar weinig aan.</p></div>
+      <div><div class="w">Met CoMove</div><p>Collega's als buddy's, met groepen, teams en uitdagingen zonder druk. Enkel collega's, nooit onbekenden.</p></div>
+      <div class="kres"><div class="w">Resultaat</div><p>Een sterkere sociale band tussen collega's, ook over teams heen.</p></div></div>
+    <div class="kmrow rv"><h3>Welzijn meetbaar</h3>
+      <div><div class="w">Vandaag</div><p>Losse acties en enquêtes: deelname en effect zijn moeilijk op te volgen.</p></div>
+      <div><div class="w">Met CoMove</div><p>Een dashboard en impactrapport met groepscijfers, nooit individuele data voor de werkgever.</p></div>
+      <div class="kres"><div class="w">Resultaat</div><p>HR volgt de deelname op en kan rapporteren over zijn welzijnsbeleid.</p></div></div>
   </div>
-  <div class="promise rv"><small>Onze belofte</small><b>Elke middagpauze samen in beweging.</b></div>
+  <div class="promise rv"><small>Onze belofte</small><b>Move together. Measure impact.</b></div>
 </div></section>
 
 <!-- BEWIJS -->
@@ -488,13 +498,13 @@ sup a{text-decoration:none;color:inherit}
       <div class="ref">Securex<sup><a href="#b3">3</a></sup></div>
     </div>
     <div class="pc s6 rv">
-      <div class="num">€1.123</div>
-      <p>Zoveel kost <strong>één dag ziekteverzuim</strong> een Belgische werkgever gemiddeld, indirecte kosten inbegrepen.</p>
-      <div class="ref">Securex, absenteïsme 2022<sup><a href="#b2">2</a></sup></div>
+      <div class="num">€1.608</div>
+      <p>Zoveel kost <strong>ziekteverzuim per voltijdse medewerker per jaar</strong>. Voor een bedrijf met 100 medewerkers is dat zo'n €160.000 per jaar.</p>
+      <div class="ref">SD Worx<sup><a href="#b2">2</a></sup></div>
     </div>
     <div class="pc s6 rv d1">
-      <div class="num" data-count="33">33<small>/36</small></div>
-      <p>bevraagde kantoormedewerkers wandelen <strong>liever met collega's</strong> dan met onbekenden uit de buurt. Daarom is CoMove er enkel voor collega's.</p>
+      <div class="num" data-count="22">22<small>/36</small></div>
+      <p>bevraagde kantoormedewerkers kiezen <strong>collega's om mee te bewegen</strong>. Amper 4 kiezen mensen uit de buurt. Daarom is CoMove er enkel voor collega's.</p>
       <div class="ref">Eigen bevraging CoMove</div>
     </div>
   </div>
@@ -508,66 +518,79 @@ sup a{text-decoration:none;color:inherit}
     <p class="lead rv d2" style="margin-top:22px">Elke werkgever in België moet een structureel welzijnsbeleid voeren, met een globaal preventieplan en een jaaractieplan, en de impact daarvan opvolgen.<sup><a href="#b4">4</a></sup> CoMove maakt van dat plan iets wat medewerkers echt elke week doen.</p>
     <div class="feats">
       <div class="feat rv"><div class="ic"><svg><use href="#i-chart"/></svg></div><div><h3>Maandelijks impactrapport</h3><p>Hoeveel activiteiten er waren, hoeveel collega's meededen en welke teams het actiefst zijn. Kant-en-klaar voor je jaaractieplan en je comité PBW.</p></div></div>
-      <div class="feat rv"><div class="ic"><svg><use href="#i-star"/></svg></div><div><h3>Employer branding die vanzelf gaat</h3><p>Een deelbare impactkaart voor LinkedIn (bijvoorbeeld "onze collega's gingen deze maand 186 keer samen naar buiten") en een kans op de jaarlijkse CoMove Award voor de meest bewegende werkgever.</p></div></div>
+      <div class="feat rv"><div class="ic"><svg><use href="#i-star"/></svg></div><div><h3>Employer branding die vanzelf gaat</h3><p>Een deelbare impactkaart voor LinkedIn (bijvoorbeeld "onze collega's gingen deze maand 186 keer samen naar buiten") en uitdagingen tussen teams, zonder druk.</p></div></div>
       <div class="feat rv"><div class="ic"><svg><use href="#i-flag"/></svg></div><div><h3>Wij zetten het mee op</h3><p>Een kick-offwandeling op jullie locatie, een uitnodigingsmail voor je medewerkers en vaste ondersteuning. Jij hoeft niets te organiseren.</p></div></div>
-      <div class="feat rv"><div class="ic"><svg><use href="#i-shield"/></svg></div><div><h3>Gesloten en veilig</h3><p>Enkel collega's met een bedrijfsadres kunnen aansluiten. Geen stappen of calorieën, geen gevoelige gezondheidsdata.</p></div></div>
+      <div class="feat rv"><div class="ic"><svg><use href="#i-shield"/></svg></div><div><h3>Gesloten en veilig</h3><p>Enkel collega's met een bedrijfsadres kunnen aansluiten. HR ziet enkel groepscijfers, nooit individuele data.</p></div></div>
     </div>
   </div>
   <div class="calc rv d1">
     <h3>Wanneer heb je CoMove terugverdiend?</h3>
     <label for="n">Aantal medewerkers <output id="nOut">100</output></label>
-    <input type="range" id="n" min="20" max="1000" step="10" value="100">
+    <input type="range" id="n" min="50" max="1000" step="25" value="100">
     <div class="res">
       <div><small>Per maand</small><b id="pm">€500</b></div>
-      <div><small>Per jaar</small><b id="py">€6.000</b></div>
+      <div><small>Per jaar (jaarabonnement)</small><b id="py">€5.000</b></div>
     </div>
-    <div class="breakeven"><b id="be">5,3 dagen</b><span id="bex">Zoveel ziektedagen per jaar vermijden, voor het hele bedrijf samen, en CoMove betaalt zichzelf terug.</span></div>
-    <p class="fine">Rekenvoorbeeld: €5 per medewerker per maand, afgezet tegen €1.123 per dag ziekteverzuim met gewaarborgd loon (Securex). De besparing is niet gegarandeerd.</p>
+    <div class="breakeven"><b id="be">3,1%</b><span id="bex">Zoveel minder ziekteverzuim volstaat, voor 100 medewerkers samen, en CoMove betaalt zichzelf terug.</span></div>
+    <p class="fine">Rekenvoorbeeld: onze pakketprijs met een jaarabonnement, afgezet tegen €1.608,81 verzuimkost per voltijdse medewerker per jaar (SD Worx). Ter vergelijking: bij medewerkers die bewegen daalde het verzuim in onderzoek van 9% naar 2% (TNO Arbeid &amp; NOC*NSF, 2003).<sup><a href="#b5">5</a></sup> De besparing is niet gegarandeerd.</p>
   </div>
 </div></section>
 
 <!-- PRIJS -->
 <section class="band" id="prijs" style="background:#E9EEEA"><div class="wrap">
   <div class="kicker rv">Prijs</div>
-  <h2 class="rv d1" style="color:var(--g2);max-width:20ch">Eenvoudig per medewerker. Gratis voor wie de app gebruikt.</h2>
-  <p class="lead rv d2" style="margin-top:18px">De werkgever betaalt, de medewerker gebruikt CoMove gratis. Zo is er voor niemand een drempel om mee te doen.</p>
+  <h2 class="rv d1" style="color:var(--g2);max-width:20ch">Vaste pakketten, betaald door de werkgever. Gratis voor wie de app gebruikt.</h2>
+  <p class="lead rv d2" style="margin-top:18px">De werkgever betaalt, de medewerker gebruikt CoMove gratis. Zo is er voor niemand een drempel om mee te doen. Je kiest het pakket dat past bij het aantal medewerkers: hoe groter het pakket, hoe lager de prijs per medewerker.</p>
   <div class="plans">
     <div class="plan rv">
       <div class="nm">Pilot</div>
-      <div class="pr">Gratis</div><div class="per">2 weken, tot 50 medewerkers</div>
+      <div class="pr">Gratis</div><div class="per">2 weken, om CoMove uit te proberen</div>
       <ul>
         <li><svg><use href="#i-check"/></svg>De volledige app voor je hele team</li>
         <li><svg><use href="#i-check"/></svg>Kick-offwandeling op locatie</li>
         <li><svg><use href="#i-check"/></svg>Impactrapport na 2 weken</li>
         <li><svg><use href="#i-check"/></svg>Geen verplichting achteraf</li>
       </ul>
-      <a class="btn ghost" href="mailto:cyriel.mrtn@gmail.com?subject=Gratis%20pilot%20CoMove">Start de pilot</a>
+      <a class="btn ghost" href="mailto:cyriel.mrtn@gmail.com?subject=Gratis%20pilot%20CoMove&amp;body=Hallo%20Cyriel%2C%0A%0AWij%20willen%20graag%20een%20gratis%20pilot%20van%202%20weken%20met%20CoMove%20starten.%0A%0ABedrijf%3A%0AAantal%20medewerkers%3A%0ALocatie%3A%0AContactpersoon%20en%20telefoonnummer%3A%0A%0AMet%20vriendelijke%20groeten%2C%0A">Start de pilot</a>
     </div>
     <div class="plan hot rv d1">
       <span class="badge">Aanbevolen</span>
-      <div class="nm">Team</div>
-      <div class="pr">€5 <small>/ medewerker / maand</small></div><div class="per">Jaarcontract, maandelijks gefactureerd</div>
+      <div class="nm">Pakket tot 100 medewerkers</div>
+      <div class="pr">€500 <small>/ maand</small></div><div class="per">€5 per medewerker · per maand of per jaar</div>
       <ul>
         <li><svg><use href="#i-check"/></svg>Onbeperkt activiteiten plannen</li>
         <li><svg><use href="#i-check"/></svg>Maandelijks impactrapport voor HR</li>
         <li><svg><use href="#i-check"/></svg>Deelbare impactkaart voor LinkedIn</li>
         <li><svg><use href="#i-check"/></svg>Kick-off en vaste ondersteuning</li>
       </ul>
-      <a class="btn org" href="#start">Plan een demo</a>
+      <a class="btn org" href="mailto:cyriel.mrtn@gmail.com?subject=Demo%20CoMove&amp;body=Hallo%20Cyriel%2C%0A%0AWij%20willen%20graag%20een%20demo%20van%2020%20minuten%20van%20CoMove.%0A%0ABedrijf%3A%0AAantal%20medewerkers%3A%0AWanneer%20past%20het%20voor%20jullie%3A%0A%0AMet%20vriendelijke%20groeten%2C%0A">Plan een demo</a>
     </div>
     <div class="plan rv d2">
-      <div class="nm">Organisatie</div>
-      <div class="pr">Op maat</div><div class="per">Vanaf 500 medewerkers of meerdere vestigingen</div>
+      <div class="nm">Vanaf 251 medewerkers</div>
+      <div class="pr">€4 <small>/ medewerker / maand</small></div><div class="per">Vaste prijs, hoe groot je team ook is</div>
       <ul>
-        <li><svg><use href="#i-check"/></svg>Alles uit Team, met volumekorting</li>
-        <li><svg><use href="#i-check"/></svg>Rapporten per vestiging en per team</li>
+        <li><svg><use href="#i-check"/></svg>Alles uit de pakketten</li>
+        <li><svg><use href="#i-check"/></svg>Jaarabonnement: €40 per medewerker per jaar</li>
+        <li><svg><use href="#i-check"/></svg>Groepen, teams en uitdagingen</li>
         <li><svg><use href="#i-check"/></svg>Kick-offs op elke locatie</li>
-        <li><svg><use href="#i-check"/></svg>Een vast aanspreekpunt</li>
       </ul>
-      <a class="btn ghost" href="#start">Neem contact op</a>
+      <a class="btn ghost" href="mailto:cyriel.mrtn@gmail.com?subject=CoMove%20voor%20meer%20dan%20250%20medewerkers&amp;body=Hallo%20Cyriel%2C%0A%0AWij%20hebben%20interesse%20in%20CoMove%20voor%20ons%20bedrijf.%0A%0ABedrijf%3A%0AAantal%20medewerkers%3A%0AAantal%20locaties%3A%0A%0AMet%20vriendelijke%20groeten%2C%0A">Neem contact op</a>
     </div>
   </div>
-  <p class="note rv">100 medewerkers kosten €500 per maand: minder dan één dag ziekteverzuim.</p>
+  <div class="tiers rv">
+    <div class="tier"><small>Tot 50 medewerkers</small><b>€300</b><span>per maand · €6,00 p.p.</span></div>
+    <div class="tier"><small>Tot 75 medewerkers</small><b>€400</b><span>per maand · €5,33 p.p.</span></div>
+    <div class="tier hot"><small>Tot 100 medewerkers</small><b>€500</b><span>per maand · €5,00 p.p.</span></div>
+    <div class="tier"><small>Tot 125 medewerkers</small><b>€600</b><span>per maand · €4,80 p.p.</span></div>
+    <div class="tier"><small>Tot 150 medewerkers</small><b>€700</b><span>per maand · €4,67 p.p.</span></div>
+    <div class="tier"><small>Tot 175 medewerkers</small><b>€775</b><span>per maand · €4,43 p.p.</span></div>
+    <div class="tier"><small>Tot 200 medewerkers</small><b>€850</b><span>per maand · €4,25 p.p.</span></div>
+    <div class="tier"><small>Tot 225 medewerkers</small><b>€925</b><span>per maand · €4,11 p.p.</span></div>
+    <div class="tier"><small>Tot 250 medewerkers</small><b>€1.000</b><span>per maand · €4,00 p.p.</span></div>
+    <div class="tier big"><small>Vanaf 251</small><b>€4,00</b><span>per medewerker per maand</span></div>
+  </div>
+  <p class="tiersnote rv">Jaarabonnement = 10 maanden betalen (2 maanden gratis) · Starten met een gratis pilot van 2 weken</p>
+  <p class="note rv">100 medewerkers kosten €500 per maand. Ziekteverzuim kost een bedrijf van die grootte zo'n €160.000 per jaar.</p>
 </div></section>
 
 <!-- TRAJECT -->
@@ -579,7 +602,7 @@ sup a{text-decoration:none;color:inherit}
     <div class="js"><div class="dot">2</div><div class="wh">Week 0</div><h3>Demo van 20 minuten</h3><p>We tonen de app en stemmen de pilot af op jullie bedrijf.</p></div>
     <div class="js"><div class="dot">3</div><div class="wh">Week 1 tot 2</div><h3>Gratis pilot</h3><p>Uitnodiging naar alle medewerkers en een kick-offwandeling. Daarna plant het team zelf.</p></div>
     <div class="js"><div class="dot">4</div><div class="wh">Week 3</div><h3>Impactrapport</h3><p>Zwart op wit: hoeveel activiteiten, hoeveel deelnemers, welke teams. Op basis daarvan beslis je.</p></div>
-    <div class="js"><div class="dot">5</div><div class="wh">Elke maand</div><h3>Blijven bewegen</h3><p>Jaarcontract, een maandelijks rapport en ondersteuning wanneer je die nodig hebt.</p></div>
+    <div class="js"><div class="dot">5</div><div class="wh">Elke maand</div><h3>Blijven bewegen</h3><p>Een abonnement per maand of per jaar, een maandelijks rapport en ondersteuning wanneer je die nodig hebt.</p></div>
   </div>
   <div class="who rv"><span><b>HR</b> koopt en volgt op</span><span><b>Medewerkers</b> gebruiken de app elke dag, gratis</span></div>
 </div></section>
@@ -589,12 +612,12 @@ sup a{text-decoration:none;color:inherit}
   <div class="kicker rv" style="color:var(--o2)">Onze visie</div>
   <h2 class="rv d1" style="max-width:18ch">Dinsdag, 12u14. Het is 2030.</h2>
   <p class="tale rv d2">In een kantoor in Hasselt gaan tegelijk dertig telefoons af. <b>"Lotte gaat wandelen."</b> Een minuut later staan er twaalf collega's aan de inkom, van boekhouding tot IT. Niemand vindt het raar. Het is gewoon <span class="o">wat je daar over de middag doet.</span></p>
-  <p class="tale rv d3" style="font-size:clamp(18px,1.7vw,21px);color:#C5D8CE;font-weight:500">Dat bedrijf scoort het hoogst op welzijn in de sector, trekt het meeste talent aan en won twee keer de CoMove Award. Zo'n bedrijf willen we van elke werkgever maken.</p>
+  <p class="tale rv d3" style="font-size:clamp(18px,1.7vw,21px);color:#C5D8CE;font-weight:500">Dat bedrijf scoort het hoogst op welzijn in de sector, en trekt het meeste talent aan. Zo'n bedrijf willen we van elke werkgever maken.</p>
   <div class="road">
-    <div class="rm now rv"><div class="y">Nu</div><h3>Samen over de middag</h3><p>Plannen, melding, één tik om mee te gaan en een herinnering, binnen één bedrijf.</p></div>
-    <div class="rm rv d1"><div class="y">2027</div><h3>Van moment naar ritme</h3><p>Vaste wekelijkse activiteiten, teamchallenges en het HR-dashboard live.</p></div>
-    <div class="rm rv d2"><div class="y">2028</div><h3>Slim en moeiteloos</h3><p>Koppeling met je agenda: CoMove stelt een activiteit voor in je vrije middag. Regenroutes binnen.</p></div>
-    <div class="rm rv d3"><div class="y">2030</div><h3>De norm in België</h3><p>Het platform voor beweging op het werk, met de jaarlijkse CoMove Award voor de meest bewegende werkgever.</p></div>
+    <div class="rm now rv"><div class="y">Vandaag</div><h3>Webapp + kick-off</h3><p>Ons MVP: een werkende webapp om te plannen, een melding, één tik om mee te gaan en een herinnering, plus een kick-off op locatie.</p></div>
+    <div class="rm rv d1"><div class="y">2027</div><h3>Van moment naar ritme</h3><p>De app in de app-store, een stappenteller, vaste wekelijkse activiteiten, uitdagingen en een dashboard voor HR.</p></div>
+    <div class="rm rv d2"><div class="y">2028</div><h3>Slim en moeiteloos</h3><p>Agendakoppeling: CoMove stelt zelf een activiteit voor op je vrije middag.</p></div>
+    <div class="rm rv d3"><div class="y">2030</div><h3>De norm in België</h3><p>Hét platform voor beweging op het werk in België.</p></div>
   </div>
   <div class="mission rv"><p>Samen bewegen over de middag moet even normaal worden als samen koffie drinken.</p><a class="btn org" href="#start">Doe mee vanaf dag één</a></div>
 </div></section>
@@ -604,7 +627,7 @@ sup a{text-decoration:none;color:inherit}
   <svg width="72" height="72" aria-hidden="true" class="rv" style="margin-bottom:26px"><use href="#logo"/></svg>
   <h2 class="rv d1">Volgende maandag staat je team buiten.</h2>
   <p class="lead rv d2">Start een gratis pilot van 2 weken. Wij regelen de kick-off, jullie bewegen. Na twee weken zie je zwart op wit wat het oplevert.</p>
-  <div class="cta rv d3"><a class="btn org" href="mailto:cyriel.mrtn@gmail.com?subject=Gratis%20pilot%20CoMove">Start een gratis pilot</a><a class="btn ghost" href="mailto:cyriel.mrtn@gmail.com?subject=Demo%20CoMove">Plan een demo van 20 minuten</a></div>
+  <div class="cta rv d3"><a class="btn org" href="mailto:cyriel.mrtn@gmail.com?subject=Gratis%20pilot%20CoMove&amp;body=Hallo%20Cyriel%2C%0A%0AWij%20willen%20graag%20een%20gratis%20pilot%20van%202%20weken%20met%20CoMove%20starten.%0A%0ABedrijf%3A%0AAantal%20medewerkers%3A%0ALocatie%3A%0AContactpersoon%20en%20telefoonnummer%3A%0A%0AMet%20vriendelijke%20groeten%2C%0A">Start een gratis pilot</a><a class="btn ghost" href="mailto:cyriel.mrtn@gmail.com?subject=Demo%20CoMove&amp;body=Hallo%20Cyriel%2C%0A%0AWij%20willen%20graag%20een%20demo%20van%2020%20minuten%20van%20CoMove.%0A%0ABedrijf%3A%0AAantal%20medewerkers%3A%0AWanneer%20past%20het%20voor%20jullie%3A%0A%0AMet%20vriendelijke%20groeten%2C%0A">Plan een demo van 20 minuten</a></div>
   <p class="mail rv d3">Of mail ons op <a href="mailto:cyriel.mrtn@gmail.com">cyriel.mrtn@gmail.com</a></p>
   <div class="team rv">
     <span><i>CM</i>Cyriel Martin</span><span><i>ML</i>Maxime Lieben</span><span><i>LM</i>Loïc Martin</span><span><i>TV</i>Tjen Vaes</span><span><i>AV</i>Alexander Van Poucke</span>
@@ -616,10 +639,11 @@ sup a{text-decoration:none;color:inherit}
   <div><a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>CoMove</a><p style="margin-top:12px">Move together. Measure impact.</p></div>
   <div><b style="color:var(--ink)">Bronnen</b>
     <ol style="margin-top:10px">
-      <li id="b1">Sianoja, Syrek, de Bloom, Korpela &amp; Kinnunen (2018). Enhancing daily well-being at work through lunchtime park walks and relaxation exercises. <a href="https://research.rug.nl/en/publications/enhancing-daily-well-being-at-work-through-lunchtime-park-walks-a/">research.rug.nl</a></li>
-      <li id="b2">Securex. Absenteïsme in 2022: kerncijfers. <a href="https://www.securex.be/getmedia/a40be748-b609-419c-85c7-330fc65df738/WhitePaper-Absenteisme-2022-nl.pdf?ext=.pdf">securex.be</a></li>
+      <li id="b1">Sianoja, Syrek, de Bloom, Korpela &amp; Kinnunen (2018). Enhancing daily well-being at work through lunchtime park walks and relaxation exercises: Recovery experiences as mediators. Journal of Occupational Health Psychology, 23(3), 428–442. <a href="https://doi.org/10.1037/ocp0000083">doi.org/10.1037/ocp0000083</a></li>
+      <li id="b2">SD Worx. Kostprijs van ziekteverzuim per voltijdse medewerker; SD Worx (2025), verzuimcijfers via Forum for the Future. <a href="https://blog.forumforthefuture.be/nl/article/langdurig-ziekteverzuim-blijft-stijgen-in-2025-minder-werknemers-kort-en-middellang-afwezig-maar-kosten-door-ziekte-nemen-toe/29802">forumforthefuture.be</a></li>
       <li id="b3">Securex. Ziekteverzuim aanpakken. <a href="https://www.securex.be/nl/personeelsbeleid/welzijn-op-het-werk/absenteisme/ziekteverzuim-aanpakken">securex.be</a></li>
       <li id="b4">FOD WASO. Algemene principes betreffende het welzijnsbeleid; Vlaanderen.be, Wettelijk kader psychosociaal welzijn. <a href="https://werk.belgie.be/nl/themas/welzijn-op-het-werk/algemene-beginselen/algemene-principes-betreffende-het-welzijnsbeleid">werk.belgie.be</a></li>
+      <li id="b5">TNO Arbeid &amp; NOC*NSF (2003). Bewegende werknemers: lager ziekteverzuim en hogere productiviteit.</li>
     </ol>
   </div>
 </div></footer>
@@ -710,10 +734,12 @@ hObs.observe($('.hero'));
 
 /* calculator */
 const n=$('#n'),eur=v=>'€'+Math.round(v).toLocaleString('nl-BE');
-function calc(){const N=+n.value,pm=N*5,py=pm*12,d=py/1123;
+const tiers={50:300,75:400,100:500,125:600,150:700,175:775,200:850,225:925,250:1000};
+function price(N){if(N>250)return N*4;return tiers[Math.max(50,Math.ceil(N/25)*25)]}
+function calc(){const N=+n.value,pm=price(N),py=pm*10,p=py/(N*1608.81)*100;
  $('#nOut').textContent=N;$('#pm').textContent=eur(pm);$('#py').textContent=eur(py);
- $('#be').textContent=d.toLocaleString('nl-BE',{maximumFractionDigits:1})+(d<1.05?' dag':' dagen');
- $('#bex').textContent=`Zoveel ziektedagen per jaar vermijden, voor ${N} medewerkers samen, en CoMove betaalt zichzelf terug.`;
+ $('#be').textContent=p.toLocaleString('nl-BE',{maximumFractionDigits:1})+'%';
+ $('#bex').textContent=`Zoveel minder ziekteverzuim volstaat, voor ${N} medewerkers samen, en CoMove betaalt zichzelf terug.`;
 }
 n.addEventListener('input',calc);calc();
 }
